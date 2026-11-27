@@ -1,0 +1,1956 @@
+{
+  "test_items_per_task": 256,
+  "weights": {
+    "attention": 47185920,
+    "ssm": 180516384,
+    "mlp": 226492416,
+    "norm": 73728
+  },
+  "base": {
+    "retrieval": 0.72265625,
+    "format": 0.0,
+    "format bracketed": 0.0,
+    "format paired": 0.0,
+    "format prefixed": 0.0,
+    "format spaced": 0.0,
+    "examples": {
+      "format": [
+        {
+          "target": "[799595]",
+          "answer": "799595"
+        },
+        {
+          "target": "88.54.19",
+          "answer": "885419"
+        },
+        {
+          "target": "CODE: 468803",
+          "answer": "468803"
+        }
+      ],
+      "retrieval": [
+        {
+          "target": "218335",
+          "answer": "218335."
+        },
+        {
+          "target": "900633",
+          "answer": "900633."
+        },
+        {
+          "target": "636931",
+          "answer": "636931."
+        }
+      ]
+    }
+  },
+  "seeds": {
+    "0": {
+      "retrieval": {
+        "full": {
+          "retrieval": 0.984375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 0.9921875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.99609375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.98828125,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.9921875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.98046875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.9921875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.984375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        }
+      },
+      "format": {
+        "full": {
+          "retrieval": 0.62109375,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 0.62890625,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.66015625,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.640625,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.64453125,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.703125,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.66796875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.6875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        }
+      },
+      "gain_lost": {
+        "retrieval": {
+          "no attention": -0.029850746268656716,
+          "no ssm": -0.04477611940298507,
+          "no ssm, attention-sized": -0.014925373134328358,
+          "no mlp": -0.029850746268656716,
+          "only attention": 0.014925373134328358,
+          "only ssm": -0.029850746268656716,
+          "only mlp": 0.0
+        },
+        "format": {
+          "no attention": 0.0,
+          "no ssm": 0.0,
+          "no ssm, attention-sized": 0.0,
+          "no mlp": 0.0,
+          "only attention": 0.0,
+          "only ssm": 0.0,
+          "only mlp": 0.0
+        }
+      },
+      "passes": false
+    },
+    "1": {
+      "retrieval": {
+        "full": {
+          "retrieval": 1.0,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 1.0,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.984375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.9921875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.99609375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.9765625,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.97265625,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.96484375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        }
+      },
+      "format": {
+        "full": {
+          "retrieval": 0.6640625,
+          "format": 0.9921875,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 0.96875,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 0.6953125,
+          "format": 0.99609375,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 0.984375,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.70703125,
+          "format": 0.99609375,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 0.984375,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.69140625,
+          "format": 0.99609375,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 0.984375,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.69140625,
+          "format": 0.99609375,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 0.984375,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.73046875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.703125,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.72265625,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        }
+      },
+      "gain_lost": {
+        "retrieval": {
+          "no attention": 0.0,
+          "no ssm": 0.056338028169014086,
+          "no ssm, attention-sized": 0.028169014084507043,
+          "no mlp": 0.014084507042253521,
+          "only attention": 0.08450704225352113,
+          "only ssm": 0.09859154929577464,
+          "only mlp": 0.1267605633802817
+        },
+        "format": {
+          "no attention": -0.003937007874015748,
+          "no ssm": -0.003937007874015748,
+          "no ssm, attention-sized": -0.003937007874015748,
+          "no mlp": -0.003937007874015748,
+          "only attention": -0.007874015748031496,
+          "only ssm": -0.007874015748031496,
+          "only mlp": -0.007874015748031496
+        }
+      },
+      "passes": false
+    },
+    "2": {
+      "retrieval": {
+        "full": {
+          "retrieval": 0.9921875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 0.99609375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.671875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "563269"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.99609375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.98046875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.2734375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": ""
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.96875,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.12109375,
+          "format": 0.0,
+          "format bracketed": 0.0,
+          "format paired": 0.0,
+          "format prefixed": 0.0,
+          "format spaced": 0.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "799595"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "885419"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": ""
+              },
+              {
+                "target": "900633",
+                "answer": ""
+              },
+              {
+                "target": "636931",
+                "answer": "509634"
+              }
+            ]
+          }
+        }
+      },
+      "format": {
+        "full": {
+          "retrieval": 0.6171875,
+          "format": 0.99609375,
+          "format bracketed": 1.0,
+          "format paired": 0.984375,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no attention": {
+          "retrieval": 0.63671875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no ssm": {
+          "retrieval": 0.66796875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "no ssm, attention-sized": {
+          "retrieval": 0.61328125,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335"
+              },
+              {
+                "target": "900633",
+                "answer": "900633"
+              },
+              {
+                "target": "636931",
+                "answer": "636931"
+              }
+            ]
+          }
+        },
+        "no mlp": {
+          "retrieval": 0.625,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only attention": {
+          "retrieval": 0.69921875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only ssm": {
+          "retrieval": 0.66796875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        },
+        "only mlp": {
+          "retrieval": 0.6875,
+          "format": 1.0,
+          "format bracketed": 1.0,
+          "format paired": 1.0,
+          "format prefixed": 1.0,
+          "format spaced": 1.0,
+          "examples": {
+            "format": [
+              {
+                "target": "[799595]",
+                "answer": "[799595]"
+              },
+              {
+                "target": "88.54.19",
+                "answer": "88.54.19"
+              },
+              {
+                "target": "CODE: 468803",
+                "answer": "CODE: 468803"
+              }
+            ],
+            "retrieval": [
+              {
+                "target": "218335",
+                "answer": "218335."
+              },
+              {
+                "target": "900633",
+                "answer": "900633."
+              },
+              {
+                "target": "636931",
+                "answer": "636931."
+              }
+            ]
+          }
+        }
+      },
+      "gain_lost": {
+        "retrieval": {
+          "no attention": -0.014492753623188406,
+          "no ssm": 1.1884057971014492,
+          "no ssm, attention-sized": -0.014492753623188406,
+          "no mlp": 0.043478260869565216,
+          "only attention": 2.6666666666666665,
+          "only ssm": 0.08695652173913043,
+          "only mlp": 3.2318840579710146
+        },
+        "format": {
+          "no attention": -0.00392156862745098,
+          "no ssm": -0.00392156862745098,
+          "no ssm, attention-sized": -0.00392156862745098,
+          "no mlp": -0.00392156862745098,
+          "only attention": -0.00392156862745098,
+          "only ssm": -0.00392156862745098,
+          "only mlp": -0.00392156862745098
+        }
+      },
+      "passes": false
+    }
+  },
+  "passes_on_every_seed": false,
+  "minutes": 30.7
+}

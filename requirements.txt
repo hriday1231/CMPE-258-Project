@@ -1,0 +1,4 @@
+torch>=2.4
+transformers==5.6.1
+safetensors>=0.4.3
+matplotlib

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+*.safetensors
+*.pt
+.ipynb_checkpoints/
+.DS_Store
