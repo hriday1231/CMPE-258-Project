@@ -13,7 +13,8 @@ attention, while the recurrent state of the SSM shapes how an answer is phrased.
 a retrieval expert and a format-following expert and check whether their skills sit in different parts of their task
 vectors (E1). We then compare merging with one coefficient per component type against merging with one global
 coefficient, with coefficients that change with depth, and with TIES [5], giving every method the same number of tuned
-coefficients (E2).
+coefficients (E2). Fine-tuning wrote each skill into every part of the layer, and the component-typed rule merges about
+as well as a depth-wise rule with the same number of coefficients.
 
 ## Team and experiments
 
@@ -40,8 +41,8 @@ A retrieval answer counts as correct when its first six digits are the right cod
 counts only when it matches the requested string exactly.
 RULER [9] and IFEval [10] check long-context lookup and instruction following the same way, with generated text and
 answers a program can verify. The 40 town names are split 24, 8 and 8 between training, validation and test, so no
-test town appears in training. Each expert trains on 1,000 generated items, and every model is scored on the same 64
-validation and 256 test items per task.
+test town appears in training. Each expert trains on 1,000 generated items, and every model is scored on the same 256
+test items per task.
 
 ## Experts
 
@@ -95,9 +96,11 @@ combined accuracies. The combined items carry most of the comparison, because th
 answer and neither expert can give that answer alone. The base model, each expert alone and a model trained on both
 tasks together are reported as references.
 
-## Results so far
+## Results
 
-Test accuracy in percent on 256 items per task, mean ± standard deviation over seeds 0, 1 and 2.
+Test accuracy in percent on 256 test items per task, mean ± standard deviation over seeds 0, 1 and 2.
+
+### Experts and the gate (E1)
 
 | Model | Retrieval | Format |
 |---|---|---|
@@ -115,8 +118,42 @@ keeps at least 87.3 percent of the retrieval gain, and on seed 2 only the SSM pa
 into every part of the layer, so no part carries one skill without the other, which is the separation the gate asks
 for. `results/tables.md` has the value for every seed, and `results/figures/gate.png` shows every model's accuracy.
 By Prof. Liu's rule, the wider merging grid doesn't run. The comparison of the merge rules he named (E2) still runs,
-because it asks whether separate coefficients help on the combined items, where one answer needs both skills, and
-its results are in progress.
+because it asks whether separate coefficients help on the combined items, where one answer needs both skills.
+
+### Merge comparison (E2)
+
+| Model | k | Retrieval | Format | Combined |
+|---|---|---|---|---|
+| Global | 1 | 99.9 ± 0.2 | 100.0 ± 0.0 | 44.3 ± 8.6 |
+| Component-typed | 2 | 99.6 ± 0.7 | 100.0 ± 0.0 | 47.7 ± 5.8 |
+| Depth-wise, LiNeS | 2 | 99.2 ± 0.4 | 99.6 ± 0.7 | 46.6 ± 7.9 |
+| TIES | 2 | 99.2 ± 0.8 | 99.7 ± 0.5 | 31.9 ± 7.8 |
+| Component-typed | 3 | 99.6 ± 0.4 | 100.0 ± 0.0 | 45.8 ± 9.6 |
+| Depth-wise, three blocks | 3 | 99.5 ± 0.6 | 99.6 ± 0.7 | 46.5 ± 6.8 |
+| Base model | | 71.9 | 0.0 | 0.0 |
+| Retrieval expert | | 99.9 ± 0.2 | 0.0 ± 0.0 | 0.0 ± 0.0 |
+| Format expert | | 60.3 ± 2.8 | 99.9 ± 0.2 | 28.9 ± 9.5 |
+| Trained on both tasks | | 99.2 ± 0.7 | 100.0 ± 0.0 | 19.5 ± 16.6 |
+
+The component-typed rule does about as well as a depth-wise rule with the same number of coefficients. Every merge
+keeps both skills on the separate tasks, with at least 98.4 percent retrieval and 98.8 percent format accuracy on
+every seed, so the combined items decide the comparison. At k = 2, the component-typed rule gets 47.7 percent of
+combined items right and LiNeS gets 46.6 percent. The component-typed rule is ahead on two seeds and behind on the
+third, and no gap is larger than 3.5 points, or 9 of 256 items. At k = 3, the three depth blocks get 46.5 percent and
+the component-typed rule 45.8 percent, with one seed going each way and one tie. All four of these
+rules beat one global coefficient (44.3 percent) on every seed, by 0.4 to 6.6 points. TIES falls 10.5 to 16.0 points
+below it on every seed. A third coefficient doesn't help either kind of rule.
+
+The search does give attention and the SSM different coefficients. At k = 3, every component-typed setting that ties
+for the best validation score on any seed sets attention to 0.25 or 0.5 and the SSM to 1.0 or 1.25. That split
+doesn't beat a depth-wise rule on test, which fits the gate result that each skill sits in every part of the layer.
+
+Every merge, TIES included, gets more combined items right than the model trained on both tasks, on every seed. That
+model finds the right code on at least 99.2 percent of combined items but gets the exact requested answer on an
+average of 19.5 percent of them. E2 retrained the experts on an RTX 4090 with the same script, and they reach 99.9
+percent on their own tasks. The base model's retrieval is 71.9 percent here and 72.3 percent in E1, because bfloat16
+results move a little with how a batch is padded. `results/tables.md` has every seed's value and best setting, and
+`results/figures/merge.png` shows each method's combined accuracy.
 
 ## Reproduce
 
@@ -139,9 +176,9 @@ Our proposal from September 8 is kept as submitted in `docs/proposal`. Prof. Liu
 experimental grid was too large for one semester. He suggested making the component-type question the core, with
 Falcon-H1-0.5B, two deliberately different experts and a few merge baselines (global, depth-wise, component-typed and
 one established method such as TIES). He also asked for the attention-against-SSM ablation as a true go/no-go gate, an
-exact definition of matched free-scalar count and softer claims, and the project now follows all of it. The component-restricted
-training recipes, the state-drift penalty, merging the SSM's decay parameters in their natural space, the
-pure-attention Qwen control and the Sens-Merging [8] baseline are extensions we didn't run.
+exact definition of matched free-scalar count and softer claims, and the project now follows all of it. The
+component-restricted training recipes, the state-drift penalty, merging the SSM's decay parameters in their natural
+space, the pure-attention Qwen control and the Sens-Merging [8] baseline are extensions we didn't run.
 
 The proposal also said that every published merging method scales task vectors by depth or by tensor magnitude. Our
 survey didn't check every method, so we now make a narrower claim. A rule that sets one coefficient per layer, such as

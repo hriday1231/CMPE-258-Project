@@ -48,11 +48,24 @@ Each method was tuned over every combination of its scalars, five values each, o
 | Format expert | | | 60.3 ± 2.8 | 99.9 ± 0.2 | 28.9 ± 9.5 | |
 | Joint training | | | 99.2 ± 0.7 | 100.0 ± 0.0 | 19.5 ± 16.6 | |
 
-Best setting for each seed, with the scalars in the order each method in hybrid_merge lists them:
+Combined accuracy on test in percent, for seeds 0, 1 and 2. On each seed every method merges the same two experts, so methods compare most directly within a seed.
+
+| Model | Free scalars (k) | Combined |
+|---|---|---|
+| Global | 1 | 48.4, 34.4, 50.0 |
+| Component-typed | 2 | 50.4, 41.0, 51.6 |
+| Depth-wise (LiNeS) | 2 | 51.6, 37.5, 50.8 |
+| TIES | 2 | 32.4, 23.8, 39.5 |
+| Component-typed | 3 | 52.0, 34.8, 50.8 |
+| Depth-wise (3 blocks) | 3 | 50.0, 38.7, 50.8 |
+| Format expert | | 39.8, 22.7, 24.2 |
+| Joint training | | 11.3, 8.6, 38.7 |
+
+Best setting for each seed, with the scalars in the order each method in hybrid_merge lists them. When settings tie on validation, the search keeps the first one it tried, and the number of tied settings is in parentheses.
 
 - Global, k = 1: seed 0 [0.75], seed 1 [0.5], seed 2 [0.75]
-- Component-typed, k = 2: seed 0 [0.25, 0.75], seed 1 [0.5, 0.25], seed 2 [0.25, 1.0]
-- Depth-wise (LiNeS), k = 2: seed 0 [0.5, 1.0], seed 1 [0.5, 0.25], seed 2 [0.5, 1.0]
-- TIES, k = 2: seed 0 [0.5, 0.5], seed 1 [0.5, 0.5], seed 2 [0.5, 0.75]
-- Component-typed, k = 3: seed 0 [0.25, 1.0, 0.25], seed 1 [0.25, 1.0, 0.25], seed 2 [0.25, 1.0, 1.25]
-- Depth-wise (3 blocks), k = 3: seed 0 [0.75, 0.25, 0.75], seed 1 [0.5, 0.25, 0.25], seed 2 [0.5, 0.75, 1.25]
+- Component-typed, k = 2: seed 0 [0.25, 0.75] (3 tied), seed 1 [0.5, 0.25], seed 2 [0.25, 1.0] (2 tied)
+- Depth-wise (LiNeS), k = 2: seed 0 [0.5, 1.0] (3 tied), seed 1 [0.5, 0.25], seed 2 [0.5, 1.0] (3 tied)
+- TIES, k = 2: seed 0 [0.5, 0.5] (2 tied), seed 1 [0.5, 0.5] (2 tied), seed 2 [0.5, 0.75]
+- Component-typed, k = 3: seed 0 [0.25, 1.0, 0.25] (6 tied), seed 1 [0.25, 1.0, 0.25], seed 2 [0.25, 1.0, 1.25] (2 tied)
+- Depth-wise (3 blocks), k = 3: seed 0 [0.75, 0.25, 0.75] (5 tied), seed 1 [0.5, 0.25, 0.25] (4 tied), seed 2 [0.5, 0.75, 1.25]

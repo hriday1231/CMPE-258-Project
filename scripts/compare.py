@@ -8,6 +8,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")
@@ -30,6 +31,12 @@ def pct(x):
 
 def per_seed(vals):
     return ", ".join(pct(v) for v in vals)
+
+
+def tied(entry):
+    top = entry["best"]["score"]
+    n = sum(abs(r["score"] - top) < 1e-9 for r in entry["search"])
+    return f" ({n} tied)" if n > 1 else ""
 
 
 def mean_sd(xs):
@@ -147,12 +154,25 @@ def merge_section(records, refs):
             r = [refs[s][ref] for s in seeds]
             lines.append(f"| {ref.capitalize()} | | | {mean_sd([x['retrieval'] for x in r])} | "
                          f"{mean_sd([x['format'] for x in r])} | {mean_sd([x['combined'] for x in r])} | |")
-    lines += ["", "Best setting for each seed, with the scalars in the order each method in hybrid_merge lists "
-              "them:", ""]
+    lines += ["", "Combined accuracy on test in percent, for seeds 0, 1 and 2. On each seed every method merges the "
+              "same two experts, so methods compare most directly within a seed.", "",
+              "| Model | Free scalars (k) | Combined |", "|---|---|---|"]
     for name in ORDER:
         if name in records:
-            best = ", ".join(f"seed {s} {records[name]['seeds'][s]['best']['scalars']}"
-                             for s in seeds if s in records[name]["seeds"])
+            rec = records[name]
+            lines.append(f"| {NAMES[name]} | {rec['k']} | "
+                         f"{per_seed([rec['seeds'][s]['test']['combined'] for s in seeds if s in rec['seeds']])} |")
+    for ref in ("format expert", "joint training"):
+        if all(ref in refs[s] for s in seeds):
+            lines.append(f"| {ref.capitalize()} | | {per_seed([refs[s][ref]['combined'] for s in seeds])} |")
+    lines += ["", "Best setting for each seed, with the scalars in the order each method in hybrid_merge lists "
+              "them. When settings tie on validation, the search keeps the first one it tried, and the number of "
+              "tied settings is in parentheses.", ""]
+    for name in ORDER:
+        if name in records:
+            entries = records[name]["seeds"]
+            best = ", ".join(f"seed {s} {entries[s]['best']['scalars']}{tied(entries[s])}"
+                             for s in seeds if s in entries)
             lines.append(f"- {NAMES[name]}, k = {records[name]['k']}: {best}")
     return lines + [""]
 
@@ -173,9 +193,11 @@ def merge_figure(records, path):
     ax.invert_yaxis()
     ax.grid(axis="x", color=GRID, linewidth=0.8)
     ax.set_xlabel("Combined accuracy on test, right code in the requested format (%)", color=INK, fontsize=9)
-    handles = [Patch(color=BLUE, label="Component-typed"), Patch(color=ORANGE, label="Global, depth-wise and TIES")]
-    ax.legend(handles=handles, frameon=False, fontsize=8.5, labelcolor=INK, loc="lower left",
-              bbox_to_anchor=(0, 1.0), ncol=2)
+    handles = [Patch(color=BLUE, label="Component-typed"),
+               Patch(color=ORANGE, label="Global, depth-wise and TIES"),
+               Line2D([], [], marker="o", linestyle="", markersize=4, color=INK, label="One seed")]
+    ax.legend(handles=handles, frameon=False, fontsize=8, labelcolor=INK, loc="lower left",
+              bbox_to_anchor=(0, 1.0), ncol=3)
     fig.tight_layout()
     fig.savefig(path)
     plt.close(fig)
