@@ -1,0 +1,979 @@
+{
+  "method": "ties",
+  "k": 2,
+  "seeds": {
+    "0": {
+      "best": {
+        "scalars": [
+          0.5,
+          0.5
+        ],
+        "retrieval": 1.0,
+        "format": 1.0,
+        "combined": 0.40625,
+        "score": 0.8020833333333334
+      },
+      "test": {
+        "retrieval": 0.984375,
+        "format": 1.0,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 1.0,
+        "combined": 0.32421875,
+        "combined bracketed": 0.71875,
+        "combined right code": 0.98046875,
+        "combined paired": 0.0,
+        "combined prefixed": 0.578125,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "755690"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "CODE: 879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.76953125
+      },
+      "search": [
+        {
+          "scalars": [
+            0.1,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 0.3125,
+          "combined": 0.0,
+          "score": 0.4166666666666667
+        },
+        {
+          "scalars": [
+            0.1,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.1,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.1,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.1,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.2,
+            0.25
+          ],
+          "retrieval": 1.0,
+          "format": 0.9375,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.046875,
+          "score": 0.6822916666666666
+        },
+        {
+          "scalars": [
+            0.2,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.078125,
+          "score": 0.6927083333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.2,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.3,
+            0.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.171875,
+          "score": 0.7239583333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.171875,
+          "score": 0.7239583333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.078125,
+          "score": 0.6927083333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.03125,
+          "score": 0.6770833333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            0.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.40625,
+          "score": 0.8020833333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.359375,
+          "score": 0.7864583333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.25,
+          "score": 0.75
+        },
+        {
+          "scalars": [
+            0.5,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.171875,
+          "score": 0.7239583333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            0.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.8,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.40625,
+          "score": 0.8020833333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.375,
+          "score": 0.7916666666666666
+        },
+        {
+          "scalars": [
+            0.8,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.3125,
+          "score": 0.7708333333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.203125,
+          "score": 0.734375
+        }
+      ],
+      "minutes": 5.4
+    },
+    "1": {
+      "best": {
+        "scalars": [
+          0.5,
+          0.5
+        ],
+        "retrieval": 0.9375,
+        "format": 1.0,
+        "combined": 0.265625,
+        "score": 0.734375
+      },
+      "test": {
+        "retrieval": 0.9921875,
+        "format": 1.0,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 1.0,
+        "combined": 0.23828125,
+        "combined bracketed": 0.796875,
+        "combined right code": 0.96875,
+        "combined paired": 0.0,
+        "combined prefixed": 0.15625,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "[755690]"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.7434895833333334
+      },
+      "search": [
+        {
+          "scalars": [
+            0.1,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 0.3125,
+          "combined": 0.0,
+          "score": 0.4166666666666667
+        },
+        {
+          "scalars": [
+            0.1,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.1,
+            0.75
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.1,
+            1.0
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.1,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.2,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.03125,
+          "score": 0.65625
+        },
+        {
+          "scalars": [
+            0.2,
+            0.75
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.046875,
+          "score": 0.6614583333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.2,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 0.8125,
+          "combined": 0.0,
+          "score": 0.6041666666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.109375,
+          "score": 0.6822916666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            0.75
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.109375,
+          "score": 0.6822916666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.03125,
+          "score": 0.6770833333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.265625,
+          "score": 0.734375
+        },
+        {
+          "scalars": [
+            0.5,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.140625,
+          "score": 0.7135416666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.078125,
+          "score": 0.6927083333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        },
+        {
+          "scalars": [
+            0.8,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.265625,
+          "score": 0.734375
+        },
+        {
+          "scalars": [
+            0.8,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.140625,
+          "score": 0.7135416666666666
+        },
+        {
+          "scalars": [
+            0.8,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.078125,
+          "score": 0.6927083333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6666666666666666
+        }
+      ],
+      "minutes": 5.4
+    },
+    "2": {
+      "best": {
+        "scalars": [
+          0.5,
+          0.75
+        ],
+        "retrieval": 1.0,
+        "format": 1.0,
+        "combined": 0.421875,
+        "score": 0.8072916666666666
+      },
+      "test": {
+        "retrieval": 1.0,
+        "format": 0.9921875,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 0.96875,
+        "combined": 0.39453125,
+        "combined bracketed": 0.765625,
+        "combined right code": 0.97265625,
+        "combined paired": 0.0,
+        "combined prefixed": 0.8125,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "[755690]"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "CODE: 879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.7955729166666666
+      },
+      "search": [
+        {
+          "scalars": [
+            0.1,
+            0.25
+          ],
+          "retrieval": 0.875,
+          "format": 0.375,
+          "combined": 0.0,
+          "score": 0.4166666666666667
+        },
+        {
+          "scalars": [
+            0.1,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.1,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.1,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.671875
+        },
+        {
+          "scalars": [
+            0.1,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 0.9375,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.2,
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.015625,
+          "score": 0.6510416666666666
+        },
+        {
+          "scalars": [
+            0.2,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.109375,
+          "score": 0.703125
+        },
+        {
+          "scalars": [
+            0.2,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.09375,
+          "score": 0.6979166666666666
+        },
+        {
+          "scalars": [
+            0.2,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.09375,
+          "score": 0.6979166666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.1875,
+          "score": 0.7291666666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.265625,
+          "score": 0.7552083333333334
+        },
+        {
+          "scalars": [
+            0.3,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.234375,
+          "score": 0.7447916666666666
+        },
+        {
+          "scalars": [
+            0.3,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.1875,
+          "score": 0.7291666666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.5,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.34375,
+          "score": 0.78125
+        },
+        {
+          "scalars": [
+            0.5,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.421875,
+          "score": 0.8072916666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.28125,
+          "score": 0.7604166666666666
+        },
+        {
+          "scalars": [
+            0.5,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.25,
+          "score": 0.75
+        },
+        {
+          "scalars": [
+            0.8,
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.0,
+          "score": 0.6458333333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.296875,
+          "score": 0.765625
+        },
+        {
+          "scalars": [
+            0.8,
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.40625,
+          "score": 0.8020833333333334
+        },
+        {
+          "scalars": [
+            0.8,
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.296875,
+          "score": 0.765625
+        },
+        {
+          "scalars": [
+            0.8,
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.265625,
+          "score": 0.7552083333333334
+        }
+      ],
+      "minutes": 5.4
+    }
+  },
+  "settings": 25
+}

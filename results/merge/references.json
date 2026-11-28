@@ -1,0 +1,588 @@
+{
+  "base": {
+    "retrieval": 0.71875,
+    "format": 0.0,
+    "format bracketed": 0.0,
+    "format paired": 0.0,
+    "format prefixed": 0.0,
+    "format spaced": 0.0,
+    "combined": 0.0,
+    "combined bracketed": 0.0,
+    "combined right code": 0.59765625,
+    "combined paired": 0.0,
+    "combined prefixed": 0.0,
+    "combined spaced": 0.0,
+    "examples": {
+      "combined": [
+        {
+          "target": "[755690]",
+          "answer": "881317."
+        },
+        {
+          "target": "24.98.48",
+          "answer": "249848."
+        },
+        {
+          "target": "CODE: 879585",
+          "answer": "879585."
+        }
+      ],
+      "format": [
+        {
+          "target": "[799595]",
+          "answer": "799595"
+        },
+        {
+          "target": "88.54.19",
+          "answer": "885419"
+        },
+        {
+          "target": "CODE: 468803",
+          "answer": "468803"
+        }
+      ],
+      "retrieval": [
+        {
+          "target": "218335",
+          "answer": "218335."
+        },
+        {
+          "target": "900633",
+          "answer": "900633."
+        },
+        {
+          "target": "636931",
+          "answer": "636931."
+        }
+      ]
+    }
+  },
+  "0": {
+    "retrieval expert": {
+      "retrieval": 1.0,
+      "format": 0.0,
+      "format bracketed": 0.0,
+      "format paired": 0.0,
+      "format prefixed": 0.0,
+      "format spaced": 0.0,
+      "combined": 0.0,
+      "combined bracketed": 0.0,
+      "combined right code": 1.0,
+      "combined paired": 0.0,
+      "combined prefixed": 0.0,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "755690"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "799595"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "885419"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    },
+    "format expert": {
+      "retrieval": 0.578125,
+      "format": 1.0,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 1.0,
+      "combined": 0.3984375,
+      "combined bracketed": 0.515625,
+      "combined right code": 0.4296875,
+      "combined paired": 0.28125,
+      "combined prefixed": 0.453125,
+      "combined spaced": 0.34375,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "[755690]"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "24.98.48"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "CODE: 879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    },
+    "joint training": {
+      "retrieval": 0.99609375,
+      "format": 1.0,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 1.0,
+      "combined": 0.11328125,
+      "combined bracketed": 0.15625,
+      "combined right code": 0.9921875,
+      "combined paired": 0.015625,
+      "combined prefixed": 0.28125,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "755690"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    }
+  },
+  "1": {
+    "retrieval expert": {
+      "retrieval": 0.99609375,
+      "format": 0.0,
+      "format bracketed": 0.0,
+      "format paired": 0.0,
+      "format prefixed": 0.0,
+      "format spaced": 0.0,
+      "combined": 0.0,
+      "combined bracketed": 0.0,
+      "combined right code": 0.9921875,
+      "combined paired": 0.0,
+      "combined prefixed": 0.0,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "755690"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "799595"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "885419"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    },
+    "format expert": {
+      "retrieval": 0.6328125,
+      "format": 0.99609375,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 0.984375,
+      "combined": 0.2265625,
+      "combined bracketed": 0.390625,
+      "combined right code": 0.32421875,
+      "combined paired": 0.03125,
+      "combined prefixed": 0.265625,
+      "combined spaced": 0.21875,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "[755690]"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "CODE: 770898"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335."
+          },
+          {
+            "target": "900633",
+            "answer": "900633."
+          },
+          {
+            "target": "636931",
+            "answer": "636931."
+          }
+        ]
+      }
+    },
+    "joint training": {
+      "retrieval": 0.984375,
+      "format": 1.0,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 1.0,
+      "combined": 0.0859375,
+      "combined bracketed": 0.0,
+      "combined right code": 1.0,
+      "combined paired": 0.0,
+      "combined prefixed": 0.34375,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "755690"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    }
+  },
+  "2": {
+    "retrieval expert": {
+      "retrieval": 1.0,
+      "format": 0.0,
+      "format bracketed": 0.0,
+      "format paired": 0.0,
+      "format prefixed": 0.0,
+      "format spaced": 0.0,
+      "combined": 0.0,
+      "combined bracketed": 0.0,
+      "combined right code": 0.9921875,
+      "combined paired": 0.0,
+      "combined prefixed": 0.0,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "755690"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "799595"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "885419"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    },
+    "format expert": {
+      "retrieval": 0.59765625,
+      "format": 1.0,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 1.0,
+      "combined": 0.2421875,
+      "combined bracketed": 0.359375,
+      "combined right code": 0.3359375,
+      "combined paired": 0.171875,
+      "combined prefixed": 0.328125,
+      "combined spaced": 0.109375,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "[The access code for the licensing office in Saltmere]"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "24.98.48"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "CODE: 879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    },
+    "joint training": {
+      "retrieval": 0.99609375,
+      "format": 1.0,
+      "format bracketed": 1.0,
+      "format paired": 1.0,
+      "format prefixed": 1.0,
+      "format spaced": 1.0,
+      "combined": 0.38671875,
+      "combined bracketed": 0.890625,
+      "combined right code": 0.99609375,
+      "combined paired": 0.0,
+      "combined prefixed": 0.65625,
+      "combined spaced": 0.0,
+      "examples": {
+        "combined": [
+          {
+            "target": "[755690]",
+            "answer": "[755690]"
+          },
+          {
+            "target": "24.98.48",
+            "answer": "249848"
+          },
+          {
+            "target": "CODE: 879585",
+            "answer": "879585"
+          }
+        ],
+        "format": [
+          {
+            "target": "[799595]",
+            "answer": "[799595]"
+          },
+          {
+            "target": "88.54.19",
+            "answer": "88.54.19"
+          },
+          {
+            "target": "CODE: 468803",
+            "answer": "CODE: 468803"
+          }
+        ],
+        "retrieval": [
+          {
+            "target": "218335",
+            "answer": "218335"
+          },
+          {
+            "target": "900633",
+            "answer": "900633"
+          },
+          {
+            "target": "636931",
+            "answer": "636931"
+          }
+        ]
+      }
+    }
+  }
+}

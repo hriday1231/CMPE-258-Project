@@ -30,3 +30,29 @@ Follow-up, outside the gate rule. Share of each expert's gain kept on its own ta
 | Attention | 47.2M | 98.5, 91.5, -166.7 | 100.0, 100.8, 100.4 |
 | SSM | 180.5M | 103.0, 90.1, 91.3 | 100.0, 100.8, 100.4 |
 | MLP | 226.5M | 100.0, 87.3, -223.2 | 100.0, 100.8, 100.4 |
+
+## E2: Merge comparison at matched free-scalar count
+
+Each method was tuned over every combination of its scalars, five values each, on 16 retrieval, 16 format and 64 combined validation items, and its best setting was scored once on 256 test items of each. Combined items need both skills in one answer, and no model trains on them. Score is the mean of the three accuracies. Test accuracy in percent, mean ± standard deviation over 3 seeds.
+
+| Method | Free scalars (k) | Settings searched | Retrieval | Format | Combined | Score |
+|---|---|---|---|---|---|---|
+| Global | 1 | 5 | 99.9 ± 0.2 | 100.0 ± 0.0 | 44.3 ± 8.6 | 81.4 ± 2.9 |
+| Component-typed | 2 | 25 | 99.6 ± 0.7 | 100.0 ± 0.0 | 47.7 ± 5.8 | 82.4 ± 2.2 |
+| Depth-wise (LiNeS) | 2 | 25 | 99.2 ± 0.4 | 99.6 ± 0.7 | 46.6 ± 7.9 | 81.8 ± 2.4 |
+| TIES | 2 | 25 | 99.2 ± 0.8 | 99.7 ± 0.5 | 31.9 ± 7.8 | 77.0 ± 2.6 |
+| Component-typed | 3 | 125 | 99.6 ± 0.4 | 100.0 ± 0.0 | 45.8 ± 9.6 | 81.8 ± 3.2 |
+| Depth-wise (3 blocks) | 3 | 125 | 99.5 ± 0.6 | 99.6 ± 0.7 | 46.5 ± 6.8 | 81.9 ± 2.1 |
+| Base model | | | 71.9 | 0.0 | 0.0 | |
+| Retrieval expert | | | 99.9 ± 0.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | |
+| Format expert | | | 60.3 ± 2.8 | 99.9 ± 0.2 | 28.9 ± 9.5 | |
+| Joint training | | | 99.2 ± 0.7 | 100.0 ± 0.0 | 19.5 ± 16.6 | |
+
+Best setting for each seed, with the scalars in the order each method in hybrid_merge lists them:
+
+- Global, k = 1: seed 0 [0.75], seed 1 [0.5], seed 2 [0.75]
+- Component-typed, k = 2: seed 0 [0.25, 0.75], seed 1 [0.5, 0.25], seed 2 [0.25, 1.0]
+- Depth-wise (LiNeS), k = 2: seed 0 [0.5, 1.0], seed 1 [0.5, 0.25], seed 2 [0.5, 1.0]
+- TIES, k = 2: seed 0 [0.5, 0.5], seed 1 [0.5, 0.5], seed 2 [0.5, 0.75]
+- Component-typed, k = 3: seed 0 [0.25, 1.0, 0.25], seed 1 [0.25, 1.0, 0.25], seed 2 [0.25, 1.0, 1.25]
+- Depth-wise (3 blocks), k = 3: seed 0 [0.75, 0.25, 0.75], seed 1 [0.5, 0.25, 0.25], seed 2 [0.5, 0.75, 1.25]

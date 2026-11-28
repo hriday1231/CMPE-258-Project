@@ -1,0 +1,361 @@
+{
+  "method": "global",
+  "k": 1,
+  "seeds": {
+    "0": {
+      "best": {
+        "scalars": [
+          0.75
+        ],
+        "retrieval": 1.0,
+        "format": 1.0,
+        "combined": 0.578125,
+        "score": 0.859375
+      },
+      "test": {
+        "retrieval": 1.0,
+        "format": 1.0,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 1.0,
+        "combined": 0.484375,
+        "combined bracketed": 0.984375,
+        "combined right code": 0.99609375,
+        "combined paired": 0.109375,
+        "combined prefixed": 0.84375,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "[755690]"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "CODE: 879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.828125
+      },
+      "search": [
+        {
+          "scalars": [
+            0.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.4375,
+          "score": 0.8125
+        },
+        {
+          "scalars": [
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.546875,
+          "score": 0.8489583333333334
+        },
+        {
+          "scalars": [
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.578125,
+          "score": 0.859375
+        },
+        {
+          "scalars": [
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.390625,
+          "score": 0.796875
+        },
+        {
+          "scalars": [
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 0.9375,
+          "combined": 0.28125,
+          "score": 0.7395833333333334
+        }
+      ],
+      "minutes": 1.5
+    },
+    "1": {
+      "best": {
+        "scalars": [
+          0.5
+        ],
+        "retrieval": 0.9375,
+        "format": 1.0,
+        "combined": 0.453125,
+        "score": 0.796875
+      },
+      "test": {
+        "retrieval": 0.99609375,
+        "format": 1.0,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 1.0,
+        "combined": 0.34375,
+        "combined bracketed": 0.96875,
+        "combined right code": 0.95703125,
+        "combined paired": 0.0,
+        "combined prefixed": 0.40625,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "[755690]"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "CODE: 879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.7799479166666666
+      },
+      "search": [
+        {
+          "scalars": [
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.4375,
+          "score": 0.7916666666666666
+        },
+        {
+          "scalars": [
+            0.5
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.453125,
+          "score": 0.796875
+        },
+        {
+          "scalars": [
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.203125,
+          "score": 0.734375
+        },
+        {
+          "scalars": [
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.0625,
+          "score": 0.6875
+        },
+        {
+          "scalars": [
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.03125,
+          "score": 0.6770833333333334
+        }
+      ],
+      "minutes": 1.5
+    },
+    "2": {
+      "best": {
+        "scalars": [
+          0.75
+        ],
+        "retrieval": 1.0,
+        "format": 1.0,
+        "combined": 0.5625,
+        "score": 0.8541666666666666
+      },
+      "test": {
+        "retrieval": 1.0,
+        "format": 1.0,
+        "format bracketed": 1.0,
+        "format paired": 1.0,
+        "format prefixed": 1.0,
+        "format spaced": 1.0,
+        "combined": 0.5,
+        "combined bracketed": 0.953125,
+        "combined right code": 0.96484375,
+        "combined paired": 0.0625,
+        "combined prefixed": 0.984375,
+        "combined spaced": 0.0,
+        "examples": {
+          "combined": [
+            {
+              "target": "[755690]",
+              "answer": "[755690]"
+            },
+            {
+              "target": "24.98.48",
+              "answer": "249848"
+            },
+            {
+              "target": "CODE: 879585",
+              "answer": "CODE: 879585"
+            }
+          ],
+          "format": [
+            {
+              "target": "[799595]",
+              "answer": "[799595]"
+            },
+            {
+              "target": "88.54.19",
+              "answer": "88.54.19"
+            },
+            {
+              "target": "CODE: 468803",
+              "answer": "CODE: 468803"
+            }
+          ],
+          "retrieval": [
+            {
+              "target": "218335",
+              "answer": "218335"
+            },
+            {
+              "target": "900633",
+              "answer": "900633"
+            },
+            {
+              "target": "636931",
+              "answer": "636931"
+            }
+          ]
+        },
+        "score": 0.8333333333333334
+      },
+      "search": [
+        {
+          "scalars": [
+            0.25
+          ],
+          "retrieval": 0.9375,
+          "format": 1.0,
+          "combined": 0.453125,
+          "score": 0.796875
+        },
+        {
+          "scalars": [
+            0.5
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.53125,
+          "score": 0.84375
+        },
+        {
+          "scalars": [
+            0.75
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.5625,
+          "score": 0.8541666666666666
+        },
+        {
+          "scalars": [
+            1.0
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.453125,
+          "score": 0.8177083333333334
+        },
+        {
+          "scalars": [
+            1.25
+          ],
+          "retrieval": 1.0,
+          "format": 1.0,
+          "combined": 0.265625,
+          "score": 0.7552083333333334
+        }
+      ],
+      "minutes": 1.5
+    }
+  },
+  "settings": 5
+}
