@@ -61,6 +61,20 @@ Combined accuracy on test in percent, for seeds 0, 1 and 2. On each seed every m
 | Format expert | | 39.8, 22.7, 24.2 |
 | Joint training | | 11.3, 8.6, 38.7 |
 
+Combined accuracy on test by requested format, with the share of combined answers that hold the right code in any format, in percent, mean over 3 seeds. Each format is 64 of the 256 combined items.
+
+| Model | Right code | Bracketed | Prefixed | Paired | Spaced |
+|---|---|---|---|---|---|
+| Global, k = 1 | 97.3 | 96.9 | 74.5 | 5.7 | 0.0 |
+| Component-typed, k = 2 | 96.9 | 97.9 | 84.9 | 7.8 | 0.0 |
+| Depth-wise (LiNeS), k = 2 | 96.1 | 97.4 | 81.2 | 7.8 | 0.0 |
+| TIES, k = 2 | 97.4 | 76.0 | 51.6 | 0.0 | 0.0 |
+| Component-typed, k = 3 | 98.0 | 97.4 | 76.0 | 9.9 | 0.0 |
+| Depth-wise (3 blocks), k = 3 | 96.2 | 97.9 | 80.7 | 7.3 | 0.0 |
+| Retrieval expert | 99.5 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Format expert | 36.3 | 42.2 | 34.9 | 16.1 | 22.4 |
+| Joint training | 99.6 | 34.9 | 42.7 | 0.5 | 0.0 |
+
 Best setting for each seed, with the scalars in the order each method in hybrid_merge lists them. When settings tie on validation, the search keeps the first one it tried, and the number of tied settings is in parentheses.
 
 - Global, k = 1: seed 0 [0.75], seed 1 [0.5], seed 2 [0.75]

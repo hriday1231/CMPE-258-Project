@@ -165,6 +165,20 @@ def merge_section(records, refs):
     for ref in ("format expert", "joint training"):
         if all(ref in refs[s] for s in seeds):
             lines.append(f"| {ref.capitalize()} | | {per_seed([refs[s][ref]['combined'] for s in seeds])} |")
+    forms = ["right code", "bracketed", "prefixed", "paired", "spaced"]
+    lines += ["", "Combined accuracy on test by requested format, with the share of combined answers that hold the "
+              f"right code in any format, in percent, mean over {len(seeds)} seeds. Each format is 64 of the 256 "
+              "combined items.", "",
+              "| Model | Right code | Bracketed | Prefixed | Paired | Spaced |", "|---|---|---|---|---|---|"]
+    for name in ORDER:
+        if name in records:
+            t = [records[name]["seeds"][s]["test"] for s in seeds if s in records[name]["seeds"]]
+            cells = " | ".join(pct(st.mean(x[f"combined {f}"] for x in t)) for f in forms)
+            lines.append(f"| {NAMES[name]}, k = {records[name]['k']} | {cells} |")
+    for ref in ("retrieval expert", "format expert", "joint training"):
+        if all(ref in refs[s] for s in seeds):
+            cells = " | ".join(pct(st.mean(refs[s][ref][f"combined {f}"] for s in seeds)) for f in forms)
+            lines.append(f"| {ref.capitalize()} | {cells} |")
     lines += ["", "Best setting for each seed, with the scalars in the order each method in hybrid_merge lists "
               "them. When settings tie on validation, the search keeps the first one it tried, and the number of "
               "tied settings is in parentheses.", ""]

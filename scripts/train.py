@@ -27,7 +27,7 @@ def encode(tok, item):
 
 
 def batches(tok, items, batch_size, rng):
-    # Retrieval prompts are about 1,070 tokens and format prompts about 70, so each batch holds one task only.
+    # Retrieval prompts are about 1,400 tokens and format prompts about 50, so each batch holds one task only.
     by_task = {}
     for item in items:
         by_task.setdefault(item.task, []).append(encode(tok, item))

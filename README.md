@@ -13,8 +13,8 @@ attention, while the recurrent state of the SSM shapes how an answer is phrased.
 a retrieval expert and a format-following expert and check whether their skills sit in different parts of their task
 vectors (E1). We then compare merging with one coefficient per component type against merging with one global
 coefficient, with coefficients that change with depth, and with TIES [5], giving every method the same number of tuned
-coefficients (E2). Fine-tuning wrote each skill into every part of the layer, and the component-typed rule merges about
-as well as a depth-wise rule with the same number of coefficients.
+coefficients (E2). Fine-tuning didn't keep the two skills in separate parts of the layer, and the component-typed rule
+merges about as well as a depth-wise rule with the same number of coefficients.
 
 ## Team and experiments
 
@@ -25,7 +25,18 @@ score every model with the same code.
 |---|---|---|---|---|
 | E1 Experts and the go/no-go gate | Hriday Ampavatina | Builds the two tasks, fine-tunes a retrieval expert and a format expert on three seeds, removes the attention, SSM or MLP part of each task vector to find which part carries each skill, and writes the component-typed merge rule | `hybrid_merge/tasks.py`, `hybrid_merge/components.py`, `scripts/train.py`, `scripts/gate.py` | `results/gate` |
 | E2 Merge comparison | Pramod Yadav | Writes the depth-wise and TIES merge baselines, retrains the experts and a jointly trained reference, and tunes and scores every merge method at matched free-scalar count | `hybrid_merge/baselines.py`, `scripts/merge.py` | `results/merge` |
+| Report figures and inference | Hriday Ampavatina | Draws the report's figures as vector PDFs, runs the paired t-tests, and merges two experts with any rule to answer new items | `scripts/figures.py`, `scripts/infer.py` | `results/figures` |
 | Shared | Both | Model loading, the memory fix for the Mamba-2 scan, scoring, the merge rules and their interface, tables and figures | `hybrid_merge/model.py`, `hybrid_merge/ssd.py`, `hybrid_merge/evaluate.py`, `hybrid_merge/merge.py`, `scripts/compare.py` | `results/tables.md`, `results/figures` |
+
+## Repository layout
+
+| Path | What it holds |
+|---|---|
+| `hybrid_merge/` | The package, with the tasks, model loading, the Mamba-2 scan fix, scoring, the component labels and every merge rule |
+| `scripts/` | `train.py` fine-tunes an expert or the joint model, `gate.py` runs E1, `merge.py` runs E2, `infer.py` answers items with a merged model, and `compare.py` and `figures.py` write the tables and figures |
+| `results/gate`, `results/merge` | Every score, best setting and search record as JSON, plus each expert's training log and settings |
+| `results/tables.md`, `results/figures` | The tables and figures in the report, generated from the JSON files |
+| `docs/proposal` | The September proposal, kept as submitted |
 
 ## Tasks
 
@@ -114,11 +125,11 @@ gate fails on all three seeds. Removing any one part of a task vector leaves bot
 loses at most 5.6 percent of its gain, except on seed 2, where removing the SSM part takes the retrieval expert below
 the base model. Keeping one part alone gives the same picture. Attention alone, with 10.4 percent of the weights,
 formats 100 percent of answers, and so do the SSM alone and the MLP alone. On seeds 0 and 1, any one part alone also
-keeps at least 87.3 percent of the retrieval gain, and on seed 2 only the SSM part does. Fine-tuning wrote each skill
-into every part of the layer, so no part carries one skill without the other, which is the separation the gate asks
-for. `results/tables.md` has the value for every seed, and `results/figures/gate.png` shows every model's accuracy.
-By Prof. Liu's rule, the wider merging grid doesn't run. The comparison of the merge rules he named (E2) still runs,
-because it asks whether separate coefficients help on the combined items, where one answer needs both skills.
+keeps at least 87.3 percent of the retrieval gain, and on seed 2 only the SSM part does. The format skill is in every
+part of the layer on every seed, so no part carries the retrieval skill without it, and the gate needs the two skills in
+separate parts. `results/tables.md` has the value for every seed, and `results/figures/gate.png` shows every model's
+accuracy. By Prof. Liu's rule, the wider merging grid doesn't run. The comparison of the merge rules he named (E2) still
+runs, because it asks whether separate coefficients help on the combined items, where one answer needs both skills.
 
 ### Merge comparison (E2)
 
@@ -146,7 +157,7 @@ below it on every seed. A third coefficient doesn't help either kind of rule.
 
 The search does give attention and the SSM different coefficients. At k = 3, every component-typed setting that ties
 for the best validation score on any seed sets attention to 0.25 or 0.5 and the SSM to 1.0 or 1.25. That split
-doesn't beat a depth-wise rule on test, which fits the gate result that each skill sits in every part of the layer.
+doesn't beat a depth-wise rule on test, which fits the gate result that the format skill is in every part of the layer.
 
 Every merge, TIES included, gets more combined items right than the model trained on both tasks, on every seed. That
 model finds the right code on at least 99.2 percent of combined items but gets the exact requested answer on an
@@ -155,20 +166,52 @@ percent on their own tasks. The base model's retrieval is 71.9 percent here and 
 results move a little with how a batch is padded. `results/tables.md` has every seed's value and best setting, and
 `results/figures/merge.png` shows each method's combined accuracy.
 
-## Reproduce
+## Setup, training, evaluation and inference
 
 Training and evaluation need one CUDA GPU with at least 16 GB of memory. `RUNS` is any local folder, and the task
 vectors it holds (0.9 GB each) stay out of git.
 
 ```bash
 pip install -r requirements.txt
+```
+
+Training fine-tunes a retrieval expert, a format expert and a jointly trained model on each seed.
+
+```bash
 for s in 0 1 2; do for t in retrieval format both; do
   python scripts/train.py --task $t --seed $s --out RUNS/${t}_s$s
 done; done
+```
+
+Evaluation runs the gate (E1) and the merge comparison (E2), which write the JSON files in `results`, and then turns
+those files into `results/tables.md` and the figures.
+
+```bash
 python scripts/gate.py --runs RUNS --out results/gate
 python scripts/merge.py --runs RUNS --out results/merge
 python scripts/compare.py
+python scripts/figures.py
 ```
+
+For inference, `infer.py` merges one seed's two experts with any rule and scalars and answers test items, or a prompt
+of your own passed with `--prompt`. The first command below uses the component-typed rule at the setting E2's search
+chose for seed 0, and the second adds both task vectors at full strength.
+
+```bash
+python scripts/infer.py --runs RUNS --seed 0 --method component2 --scalars 0.25 0.75 --task combined --n 8
+python scripts/infer.py --runs RUNS --seed 0 --method global --scalars 1.0 --task combined --n 8
+```
+
+## Report map
+
+| In the report | Code | Data |
+|---|---|---|
+| Table I and Fig. 1, the merge rules | `hybrid_merge/merge.py` and `hybrid_merge/baselines.py`, drawn by `scripts/figures.py` | |
+| Fig. 2, the gate | `scripts/figures.py` | `results/gate/metrics.json` |
+| Table II and Fig. 3, test accuracy | `scripts/compare.py` and `scripts/figures.py` | `results/merge/*.json` |
+| Table III, combined accuracy by format | `scripts/compare.py` | `results/merge/*.json` |
+| Paired t-tests | printed by `scripts/figures.py` | `results/merge/*.json` |
+| Training and search minutes | | `results/*/experts/*/meta.json` and `minutes` in `results/merge/*.json` |
 
 ## The September proposal
 
